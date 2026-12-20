@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "kind": "integration",
+  "id": "opencode",
+  "version": 1,
+  "title": "OpenCode",
+  "provider": "opencode",
+  "focus": "general"
+}

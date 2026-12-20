@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "kind": "integration",
+  "id": "claude",
+  "version": 1,
+  "title": "Claude Code",
+  "provider": "claude",
+  "focus": "general"
+}

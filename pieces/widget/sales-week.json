@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "kind": "widget",
+  "id": "sales-week",
+  "version": 1,
+  "title": "Sales week",
+  "items": [
+    "earnings",
+    "today",
+    "comparison"
+  ]
+}

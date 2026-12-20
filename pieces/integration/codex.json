@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "kind": "integration",
+  "id": "codex",
+  "version": 1,
+  "title": "Codex",
+  "provider": "codex",
+  "focus": "general"
+}
