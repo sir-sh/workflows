@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "kind": "widget",
+  "id": "project-pulse",
+  "version": 1,
+  "title": "Project pulse",
+  "items": [
+    "attention",
+    "requests",
+    "routines",
+    "workflows"
+  ]
+}

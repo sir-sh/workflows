@@ -1,4 +1,6 @@
-# Sir workflow registry
+# Sir registry
+
+[Install, build and submit integration and widget pieces](PIECES.md) alongside the workflows below. Browse [Codex](pieces/integration/codex.json), [Claude Code](pieces/integration/claude.json), [OpenCode](pieces/integration/opencode.json), [Project pulse](pieces/widget/project-pulse.json) and [Sales week](pieces/widget/sales-week.json).
 
 Reusable workflows for [Sir](https://www.sir.sh/docs/QUICKSTART). Use Sir in a Linux or macOS shell and run them from the target project's root.
 
