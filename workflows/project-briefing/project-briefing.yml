@@ -1,0 +1,8 @@
+description: Check root manifests, lockfiles and disk space without a model or network.
+steps:
+  - name: Validate root manifests
+    task: project.manifests
+  - name: Check for matching lockfiles
+    task: project.lockfiles
+  - name: Check available project storage
+    task: project.capacity

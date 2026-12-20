@@ -4,6 +4,7 @@ Reusable workflows for [Sir](https://www.sir.sh/docs/QUICKSTART). Use Sir in a L
 
 | Workflow | Purpose |
 | --- | --- |
+| [project-briefing](workflows/project-briefing) | Check manifests, lockfiles and disk capacity locally with a Sir build supporting routines |
 | [project-setup](workflows/project-setup) | Install locked PHP and npm dependencies |
 | [pre-release-checks](workflows/pre-release-checks) | Run a project's existing release checks |
 | [release-notes](workflows/release-notes) | Preview a commit list since a selected ref |
