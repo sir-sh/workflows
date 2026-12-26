@@ -1,0 +1,19 @@
+{
+  "schema": 2,
+  "kind": "widget",
+  "id": "sales-pulse",
+  "title": "Sales pulse",
+  "version": 1,
+  "items": [
+    "earnings",
+    "mean-3",
+    "peak-7"
+  ],
+  "layout": "auto",
+  "wide": [
+    "peak-7"
+  ],
+  "compact": [
+    "earnings"
+  ]
+}

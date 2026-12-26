@@ -23,3 +23,24 @@ Submission prompts for review and opens a GitHub pull request. Use a configured 
 - No executable fields, HTML, shell fragments, API URLs or private settings. Installing a piece never invokes an agent. The existing workflow review and execution rules still apply to YAML.
 
 Use **Registry** in Sir to preview and install the pinned bytes. Reload Home, then open **Add widget** or ask an installed agent by name. Remove a piece with `sir piece remove widget/my-day` before installing a different version.
+
+## Schema 2 dashboards
+
+Dashboard exports from **Edit layout → Share via registry** use schema 2.
+See [Sales pulse](pieces/widget/sales-pulse.json) for a working example.
+Use a recent Sir CLI with schema 2 support. Older clients skip these presets.
+Schema 1 widgets and integrations remain valid.
+
+- Keep the schema 1 widget fields, with `schema` set to 2. Add the required
+  `layout` (auto, shelf, split or board), `wide` and `compact` arrays. Each
+  resized ID must be in `items` and appear in at most one size list, once.
+  All other sizes are automatic. Small screens stack the cards.
+- Alongside schema 1 tiles, use `pulls`, `issues`, `mail` and `calendar` for
+  on-demand counts. Adding these tiles never signs in or starts a lookup.
+- Earnings metrics use `mean-N`, `peak-N`, `total-N` or `change-N` with
+  N from 1 to 7, ending today. Change is the difference from the preceding
+  N days. The local two-week export supplies the values.
+- Review your public title and ID, then run the exported submission command
+  from the download directory. For example, use
+  `sir piece submit widget/sales-pulse --file=sales-pulse.json`. Increment
+  the version before submitting an update to an existing preset.
